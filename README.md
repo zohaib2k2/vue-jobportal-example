@@ -16,6 +16,11 @@ See [Vite Configuration Reference](https://vite.dev/config/).
 npm install
 ```
 
+### Start the JSON backend server
+```sh
+npm run server
+```
+
 ### Compile and Hot-Reload for Development
 
 ```sh
